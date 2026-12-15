@@ -1,13 +1,11 @@
 package by.primech85.modul1;
 
 public class ReverseLetter {
-  public static void main(String[] args) {
-    String str = "J@va the be$t!123";
-    str = reverseLetter(str);
-    System.out.println(str);
-  }
-
-  public static String reverseLetter(String str) {
+  public String reverseLetter(String str) {
+    if (str == "" || str == null) {
+      System.out.println("Ошибка введена пустая строка или null");
+      return null;
+    }
     char[] arr = str.toCharArray();
     int left = 0, right = str.length() - 1;
     while (left < right) {
